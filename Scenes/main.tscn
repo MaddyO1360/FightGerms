@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c3kqnf1potr3d"]
+
+[ext_resource type="Texture2D" uid="uid://mw11pp58r7d0" path="res://Assets/Background.png" id="1_jjgbg"]
+[ext_resource type="PackedScene" uid="uid://brwgujcnbfh6v" path="res://Scenes/boy.tscn" id="2_bo1nx"]
+
+[node name="main" type="Node2D" unique_id=70950120]
+
+[node name="bckgrnd" type="Sprite2D" parent="." unique_id=1639643605]
+position = Vector2(574.5, 325)
+scale = Vector2(0.49, 0.4)
+texture = ExtResource("1_jjgbg")
+
+[node name="boy" parent="." unique_id=771742713 instance=ExtResource("2_bo1nx")]
+position = Vector2(608, 303.5)
+scale = Vector2(0.49, 0.43231708)

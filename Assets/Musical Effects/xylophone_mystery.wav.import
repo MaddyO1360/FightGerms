@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://r2qbbbb0dnnw"
+path="res://.godot/imported/xylophone_mystery.wav-cb7206a04eb202b782830f232656f55d.sample"
+
+[deps]
+
+source_file="res://Assets/Musical Effects/xylophone_mystery.wav"
+dest_files=["res://.godot/imported/xylophone_mystery.wav-cb7206a04eb202b782830f232656f55d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

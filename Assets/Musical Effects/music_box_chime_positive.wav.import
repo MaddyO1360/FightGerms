@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bwvcnq767biwp"
+path="res://.godot/imported/music_box_chime_positive.wav-f4770fde35b316ca36c1d39c3558c52a.sample"
+
+[deps]
+
+source_file="res://Assets/Musical Effects/music_box_chime_positive.wav"
+dest_files=["res://.godot/imported/music_box_chime_positive.wav-f4770fde35b316ca36c1d39c3558c52a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

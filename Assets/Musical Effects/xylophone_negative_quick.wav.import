@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c1ow45001eyn8"
+path="res://.godot/imported/xylophone_negative_quick.wav-3c353ad3ef60ec9b345ef40671f736af.sample"
+
+[deps]
+
+source_file="res://Assets/Musical Effects/xylophone_negative_quick.wav"
+dest_files=["res://.godot/imported/xylophone_negative_quick.wav-3c353ad3ef60ec9b345ef40671f736af.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

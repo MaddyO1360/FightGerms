@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cga3vf55q56hg"
+path="res://.godot/imported/grand_piano_chime_positive.wav-038d5f5b49a87491e80f38ffe65e6e9b.sample"
+
+[deps]
+
+source_file="res://Assets/Musical Effects/grand_piano_chime_positive.wav"
+dest_files=["res://.godot/imported/grand_piano_chime_positive.wav-038d5f5b49a87491e80f38ffe65e6e9b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

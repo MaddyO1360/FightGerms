@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dr84akp10pji0"
+path="res://.godot/imported/dice_roll_3.wav-f4967c67826de644ac9851a6e205eeb5.sample"
+
+[deps]
+
+source_file="res://Assets/Card and Board/dice_roll_3.wav"
+dest_files=["res://.godot/imported/dice_roll_3.wav-f4967c67826de644ac9851a6e205eeb5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

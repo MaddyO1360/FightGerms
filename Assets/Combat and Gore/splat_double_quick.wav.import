@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c4p1i48eqh5kq"
+path="res://.godot/imported/splat_double_quick.wav-d87ecf4aead7cf6119aac5bc18b18a0e.sample"
+
+[deps]
+
+source_file="res://Assets/Combat and Gore/splat_double_quick.wav"
+dest_files=["res://.godot/imported/splat_double_quick.wav-d87ecf4aead7cf6119aac5bc18b18a0e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

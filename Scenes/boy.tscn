@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://brwgujcnbfh6v"]
+
+[ext_resource type="Texture2D" uid="uid://duee2obl5jjnc" path="res://Assets/Boy.png" id="1_7dqp0"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rhh7w"]
+radius = 20.484161
+height = 138.5882
+
+[node name="Sprite2D" type="Sprite2D" unique_id=771742713]
+scale = Vector2(0.49, 0.4)
+texture = ExtResource("1_7dqp0")
+
+[node name="leftArm" type="Area2D" parent="." unique_id=686824307]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="leftArm" unique_id=2031194801]
+position = Vector2(334.69382, -122.5)
+rotation = -0.27470475
+scale = Vector2(5, 5)
+shape = SubResource("CapsuleShape2D_rhh7w")
+
+[node name="rightArm" type="Area2D" parent="." unique_id=1445307519]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="rightArm" unique_id=306817802]
+position = Vector2(-546.93884, -85.00001)
+rotation = 0.09898338
+scale = Vector2(5, 5)
+shape = SubResource("CapsuleShape2D_rhh7w")

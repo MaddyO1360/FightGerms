@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://4ek810p528h6"]
+
+[ext_resource type="Script" uid="uid://cohmggmqtyy1f" path="res://Scripts/MainMenu.gd" id="1_pposm"]
+
+[node name="MainMenu" type="Node2D" unique_id=817454292]
+script = ExtResource("1_pposm")
+
+[node name="Control" type="Control" parent="." unique_id=230284639]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Start" type="Button" parent="Control" unique_id=950213623]
+layout_mode = 0
+offset_left = 372.0
+offset_top = 171.0
+offset_right = 683.0
+offset_bottom = 289.0
+text = "Start"
+
+[node name="Instructions" type="Button" parent="Control" unique_id=1358249443]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 351.0
+offset_right = 682.0
+offset_bottom = 469.0
+text = "Instructions"
+
+[node name="Quit" type="Button" parent="Control" unique_id=504040182]
+layout_mode = 0
+offset_left = 372.0
+offset_top = 525.0
+offset_right = 683.0
+offset_bottom = 643.0
+text = "Quit"
+
+[connection signal="pressed" from="Control/Start" to="." method="_on_start_pressed"]
+[connection signal="button_down" from="Control/Instructions" to="." method="_on_instructions_button_down"]
+[connection signal="button_down" from="Control/Quit" to="." method="_on_quit_button_down"]

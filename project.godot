@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="FightAGerm"
+run/main_scene="uid://4ek810p528h6"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

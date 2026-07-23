@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ceta3va0slqqn"
+path="res://.godot/imported/chips_in_sack_short.wav-bfd43d12c89e9e996e864ad42448a71e.sample"
+
+[deps]
+
+source_file="res://Assets/Card and Board/chips_in_sack_short.wav"
+dest_files=["res://.godot/imported/chips_in_sack_short.wav-bfd43d12c89e9e996e864ad42448a71e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

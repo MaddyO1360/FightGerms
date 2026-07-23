@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://i0f4pniryte4"
+path="res://.godot/imported/synth_bass_inn.wav-f90dfb49848ab0fc35ff2b6f310c8388.sample"
+
+[deps]
+
+source_file="res://Assets/Musical Effects/synth_bass_inn.wav"
+dest_files=["res://.godot/imported/synth_bass_inn.wav-f90dfb49848ab0fc35ff2b6f310c8388.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://6g7qpvdtuk52"
+path="res://.godot/imported/grand_piano_level_complete.wav-c309d55b5f8085b14fc1b9d738d4600c.sample"
+
+[deps]
+
+source_file="res://Assets/Musical Effects/grand_piano_level_complete.wav"
+dest_files=["res://.godot/imported/grand_piano_level_complete.wav-c309d55b5f8085b14fc1b9d738d4600c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
